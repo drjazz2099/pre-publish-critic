@@ -1,0 +1,29 @@
+{
+  "forbidEmDashes": true,
+  "wordsPerMinute": 220,
+  "maxReadTimeDriftMinutes": 1,
+  "dialectRules": [
+    { "avoid": "organization", "prefer": "organisation" },
+    { "avoid": "organizations", "prefer": "organisations" },
+    { "avoid": "behavior", "prefer": "behaviour" },
+    { "avoid": "optimize", "prefer": "optimise" },
+    { "avoid": "optimizing", "prefer": "optimising" },
+    { "avoid": "analyze", "prefer": "analyse" },
+    { "avoid": "standardize", "prefer": "standardise" },
+    { "avoid": "centralized", "prefer": "centralised" },
+    { "avoid": "prioritize", "prefer": "prioritise" },
+    { "avoid": "recognized", "prefer": "recognised" },
+    { "avoid": "color", "prefer": "colour" }
+  ],
+  "watchlistTerms": [
+    "ACME-INTERNAL",
+    "CONFIDENTIAL-CODENAME"
+  ],
+  "bannedPhrases": [
+    "here is the hard truth",
+    "quite the opposite",
+    "game-changer",
+    "in today's fast-paced world",
+    "unlock the power of"
+  ]
+}
